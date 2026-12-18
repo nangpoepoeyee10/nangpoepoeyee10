@@ -1,6 +1,6 @@
 # Hi, I'm Nang Poe Poe Yee (Poe Poe) 👋
 
-**Full-Stack Web Developer** based in Yangon, Myanmar, building scalable web applications, reliable backend APIs, and practical business systems — from intuitive interfaces to production deployment.
+**Full-Stack Developer** based in Yangon, Myanmar, building scalable web applications, reliable backend APIs, and practical business systems — from intuitive interfaces to production deployment.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-a78bfa?style=for-the-badge&logo=vercel&logoColor=white)](https://nangpoepoeyee-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nangpoepoeyee)
